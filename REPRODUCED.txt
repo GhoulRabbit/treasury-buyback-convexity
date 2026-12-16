@@ -1,0 +1,27 @@
+Replication record, 17 December 2026
+The convexity cost of funding long Treasury buybacks, version 1.0
+
+Independent directory, original output files removed before recomputation.
+CPython 3.12.14 with site packages disabled for the standard verification run.
+15 result files and the LaTeX exhibits match byte for byte.
+XeLaTeX, TeX Live 2024, three passes with shell escape disabled.
+All 19 pages agree in extracted layout text and in a 72 dpi rendering.
+Times New Roman and TeX Gyre Termes Math embedded. Body size 12 bp.
+
+Source reconciliation
+102 completed nominal liquidity operations, 753 positive awards across all buckets.
+53 long operations and 301 positive lines matched to individual TreasuryDirect XML releases.
+817 issuance terms checked against accepted totals less SOMA.
+50 unmatured balance controls and 300 curve-rate checks passed.
+
+Verification
+60 exact funding systems classified by feasible bases or strict separation.
+260 supporting-line checks at the 13 shift nodes, including interpolation allowance.
+Separate floating-point linear programs using raw inputs checked 60 scale problems,
+40 central and pooled optima, 20 reverse problems, 20 pooling thresholds,
+40 coupon bracket endpoints, 10 annual coupon floors and 500 shock cases.
+These are additional arithmetic checks by the same research assistant.
+The public interval verifier uses the input tables and certificates without a solver.
+
+PDF SHA-256  b5d0be799da88a9f17b11f0db9f1d0f9ba2495a285b89c60dfb30e3af237db14
+LaTeX SHA-256  26ab0fe04a167836613c0b61a8794b5167c4de65810d2b47c6ccb6f05efacae2

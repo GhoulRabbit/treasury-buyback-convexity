@@ -1,0 +1,39 @@
+{
+  "retrieved_UTC": "2026-12-16",
+  "vintage_note": "U.S. Treasury Fiscal Data and Federal Reserve Board staff estimates. Revisions may change source hashes. Sample ends September 30, 2026.",
+  "files": [
+    {
+      "name": "auctions_query.full.json",
+      "sha256": "002b5e7d36b133c4ab032cf1d7a302ed1136ca0623a145eb2840a3c21aa9e425",
+      "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/auctions_query?filter=auction_date%3Agte%3A2024-01-01%2Cauction_date%3Alte%3A2026-12-16&page%5Bsize%5D=10000"
+    },
+    {
+      "name": "buybacks_operations.full.json",
+      "sha256": "9afefa36cddf3f2f8102ff93ce4ec2158428b60093d543f6a622d9e2f0e4880a",
+      "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/buybacks_operations?filter=operation_date%3Agte%3A2024-01-01%2Coperation_date%3Alte%3A2026-12-16&page%5Bsize%5D=10000"
+    },
+    {
+      "name": "buybacks_security_details.full.json",
+      "sha256": "41dce8a75c575c9473d3821dd660a43305c4ef7db1fb71a754db53f8f9394968",
+      "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/buybacks_security_details?filter=operation_date%3Agte%3A2024-01-01%2Coperation_date%3Alte%3A2026-12-08&page%5Bsize%5D=10000"
+    },
+    {
+      "name": "stock.full.json",
+      "sha256": "76eb27c2802d1cbcc7e26c5ba02fe0e016d60e612345d54aba70e66cb95d6521",
+      "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/debt/mspd/mspd_table_3_market?filter=record_date%3Ain%3A%282024-06-30%2C2024-09-30%2C2024-12-31%2C2025-03-31%2C2025-06-30%2C2025-09-30%2C2025-12-31%2C2026-03-31%2C2026-06-30%2C2026-09-30%29&page%5Bsize%5D=10000"
+    },
+    {
+      "name": "gsw.csv",
+      "sha256": "cc9264cb2442fcfad2cce2dd17bc65e668c5a9374a0f9441e87e8e7236475253",
+      "url": "https://www.federalreserve.gov/data/yield-curve-tables/feds200628.csv"
+    }
+  ],
+  "frozen_csv_sha256": {
+    "auctions.csv": "79b23448a5edbb8d384f4ae43e6adb3c4950944a457c0511b6b9f390c1bba271",
+    "curve.csv": "deb3438df5c52ce9f14149e258044918f4addf2da639125ca3661b3af888b684",
+    "operations.csv": "f5b492af48b62916ac2eaa4af7867651eca913a2e20fc10a52a2f8c8b1fb1518",
+    "purchases.csv": "5f20d63401f2f2f8f6a3bda7899089f4f1c05be8df29883f02d6713497a92a58",
+    "stock.csv": "ca2c29fe255c113c2d39f900b2f9496e06648d494dedef9ff58abeeae4972d67",
+    "stock_controls.csv": "500f1cceae211c8cc1f24408a8fdd28dc5e7b5abff70d39da266eb39790f45f7"
+  }
+}

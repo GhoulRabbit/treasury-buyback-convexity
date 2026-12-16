@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Cite the version of the preprint used in your work."
+title: "The convexity cost of funding long Treasury buybacks"
+type: software
+authors:
+  - family-names: Nie
+    given-names: Zirun
+    affiliation: "Qiuzhen College, Tsinghua University"
+version: "1.0"
+date-released: "2026-12-17"
+repository-code: "https://github.com/GhoulRabbit/treasury-buyback-convexity"
+url: "https://ghoulrabbit.github.io/treasury-buyback-convexity/"
+preferred-citation:
+  type: report
+  title: "The convexity cost of funding long Treasury buybacks"
+  authors:
+    - family-names: Nie
+      given-names: Zirun
+  year: 2026
+  month: 12
+  version: "1.0"
+  url: "https://github.com/GhoulRabbit/treasury-buyback-convexity/tree/v1.0"

@@ -1,0 +1,24 @@
+{
+  "amounts_USD_bn": {
+    "carried": "78.340282276550",
+    "clean": "77.548454960000",
+    "dirty": "78.205861242036",
+    "face": "108.255000000000"
+  },
+  "counts": {
+    "bills": 603,
+    "feasible_D": 10,
+    "feasible_W": 9,
+    "issues": 817,
+    "joint_D": 10,
+    "joint_DV": 9,
+    "joint_DW": 8,
+    "joint_DWV": 4,
+    "joint_W": 9,
+    "joint_WV": 9,
+    "long": 301,
+    "pool_D": 10,
+    "pool_W": 8,
+    "retired_before_end": 3
+  }
+}

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The convexity cost of funding long Treasury buybacks · Zirun Nie</title>
+<meta name="description" content="Can Treasury replace dollar duration or weighted average maturity without adding convexity? Bounds, counterexamples and reproducible data for 53 long-end US Treasury buybacks.">
+<meta name="citation_title" content="The convexity cost of funding long Treasury buybacks">
+<meta name="citation_author" content="Nie, Zirun">
+<meta name="citation_publication_date" content="2026/12/17">
+<meta name="citation_pdf_url" content="https://ghoulrabbit.github.io/treasury-buyback-convexity/paper.pdf">
+<meta name="citation_technical_report_institution" content="Qiuzhen College, Tsinghua University">
+<link rel="canonical" href="https://ghoulrabbit.github.io/treasury-buyback-convexity/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ScholarlyArticle","headline":"The convexity cost of funding long Treasury buybacks","alternativeHeadline":"美国长期国债回购融资的凸性代价","author":{"@type":"Person","name":"Zirun Nie","affiliation":{"@type":"CollegeOrUniversity","name":"Tsinghua University"}},"inLanguage":"en","datePublished":"2026-12-17","version":"1.0","url":"https://ghoulrabbit.github.io/treasury-buyback-convexity/","encoding":{"@type":"MediaObject","contentUrl":"https://ghoulrabbit.github.io/treasury-buyback-convexity/paper.pdf","encodingFormat":"application/pdf"},"keywords":["Treasury buybacks","debt management","convexity","weighted average maturity","duration","债券久期"]}
+</script>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:clamp(26px,6vw,70px) max(22px,4vw);max-width:860px;color:#182322;background:#fafaf7;font:1.17rem/1.6 Georgia,"Times New Roman",serif}h1,h2{line-height:1.16;letter-spacing:-.023em;font-weight:normal}h1{font-size:clamp(2rem,5.2vw,3.34rem);margin:.42em 0}h2{font-size:1.55rem;margin-top:1.5em}a{color:#125651;text-underline-offset:.17em}a:focus-visible{outline:3px solid #be7028}header,footer{font: .91rem/1.55 system-ui,sans-serif;color:#465754}header{border-top:2px solid #183b37;padding-top:1em;letter-spacing:.1em;text-transform:uppercase}nav{display:flex;align-items:center;gap:1.15em;flex-wrap:wrap;margin:1.45em 0 1.7em;font:1rem/1.4 system-ui,sans-serif}nav a:first-child{background:#143e3a;color:white;text-decoration:none;padding:.62em 1.08em;border-radius:3px}.credit{font-size:1.05rem}footer{border-top:1px solid #a3ada8;margin-top:2.5em;padding-top:1em}.cite{overflow-wrap:anywhere}p[lang=zh-Hans]{font:1.06rem/1.85 "Songti SC",SimSun,serif}
+</style>
+</head>
+<body>
+<header>Finance · Working paper &nbsp; / &nbsp; 17 December 2026</header>
+<main>
+<h1>The convexity cost of funding long Treasury buybacks</h1>
+<p class="credit">Zirun Nie · Qiuzhen College, Tsinghua University</p>
+<nav aria-label="Research materials"><a href="paper.pdf">Read the paper</a><a href="https://github.com/GhoulRabbit/treasury-buyback-convexity/tree/v1.0">Data and code</a><a href="REPRODUCED.txt">Replication record</a><a href="#cite">Cite</a></nav>
+<h2>Can Treasury replace duration without adding convexity?</h2>
+<p>In 2026Q3, a mix of two 5.125 percent bonds matched the dollar duration of the long nominal buybacks with the least convexity among 81 funding choices and all their mixtures. It still added 22.30 years squared of convexity per dollar raised.</p>
+<p>The same sign holds in ten consecutive quarters for the separate long-bucket account. Maintaining the reference stock’s weighted average maturity also implies an increase whenever feasible. Accepting as little as 1.28 to 9.60 hours of shortening, depending on the quarter, makes unchanged or lower convexity feasible. Pooling the shorter nominal liquidity purchases with the long ones reverses the duration conclusion in every quarter.</p>
+<p>These are bounds for hypothetical funding at fixed auction terms. The analysis uses 53 operations and 817 auction terms from 2024Q2 through 2026Q3. It makes no claim about the actual allocation of issuance proceeds.</p>
+<h2 lang="zh-Hans">美国长期国债回购融资的凸性代价</h2>
+<p lang="zh-Hans">美国财政部回购长期国债，怎样发新债才能维持美元久期或加权平均到期期限，同时让凸性不增加？将长期回购单独融资，十个季度的拍卖条件都给出了严格下界。将较短期限的名义债券流动性支持回购合并融资后，十个季度都能在维持美元久期的同时降低凸性，八个季度也能在维持平均期限的同时降低凸性。</p>
+<h2 id="cite">Citation</h2>
+<p class="cite">Zirun Nie. <i>The convexity cost of funding long Treasury buybacks.</i> Preprint, version 1.0, December 17, 2026. <a href="https://github.com/GhoulRabbit/treasury-buyback-convexity/tree/v1.0">https://github.com/GhoulRabbit/treasury-buyback-convexity/tree/v1.0</a></p>
+</main>
+<footer>AI assistance by Astra in research design, proofs, calculations and writing is detailed in the paper. <a href="https://github.com/GhoulRabbit/treasury-buyback-convexity/blob/v1.0/DATA.md">Data dictionary</a> · <a href="https://github.com/GhoulRabbit/treasury-buyback-convexity/blob/v1.0/sources.json">Public sources</a></footer>
+</body>
+</html>
