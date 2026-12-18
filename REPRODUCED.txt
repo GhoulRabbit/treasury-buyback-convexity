@@ -1,3 +1,9 @@
+Current typesetting, 19 pages
+paper.pdf SHA-256  2e362532566261a97b863166c8275a249fee452784f63cd58c5183f3dd951013
+paper.tex SHA-256  fac26d4c6c1932dcc9fc2e9dc599230385fede4f99b0048d7a69a1f169efb1f3
+
+Original replication record for commit f368e2a16a23f9a7a2dfbaec1a7ab8f636efcc12
+
 Replication record, 17 December 2026
 The convexity cost of funding long Treasury buybacks, version 1.0
 

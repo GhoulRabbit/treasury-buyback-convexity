@@ -1,16 +1,10 @@
 \documentclass[12pt,a4paper]{article}
-\usepackage[hmargin=25mm,vmargin=24mm]{geometry}
+\usepackage[hmargin=27mm,top=23mm,bottom=25mm]{geometry}
 \usepackage{amsmath,amssymb,amsthm,fontspec,unicode-math,microtype,booktabs,needspace,tikz}
 \usepackage[hidelinks,unicode]{hyperref}
 \setmainfont{Times New Roman}
 \setmathfont{texgyretermes-math.otf}
-\setlength{\parskip}{6bp}
-\setlength{\parindent}{1.15em}
 \setlength{\emergencystretch}{2em}
-\raggedbottom
-\widowpenalty=10000
-\clubpenalty=10000
-\AtBeginDocument{\fontsize{12bp}{19bp}\selectfont}
 \newtheorem{theorem}{Theorem}
 \newtheorem{proposition}[theorem]{Proposition}
 \newtheorem{lemma}[theorem]{Lemma}
@@ -22,15 +16,20 @@
 \newcommand{\R}{\mathbb R}
 \hypersetup{pdftitle={The convexity cost of funding long Treasury buybacks},pdfauthor={Zirun Nie}}
 \input{exhibits.tex}
+\setlength{\parskip}{6bp}
+\setlength{\parindent}{1.15em}
+\raggedbottom
+\widowpenalty=6500
+\clubpenalty=6500
+\AtBeginDocument{\fontsize{12bp}{19bp}\selectfont}
 \begin{document}
 \begin{center}
 {\fontsize{19bp}{23bp}\selectfont\bfseries The convexity cost of funding long Treasury buybacks\par}
-\vspace{5pt}{\large Zirun Nie\par}
-Qiuzhen College, Tsinghua University\par
-17 December 2026 \quad Version 1.0
+\vspace{6pt}{\large Zirun Nie\par}
+{\small Qiuzhen College, Tsinghua University\par}
+\vspace{3pt}Version 1.0, 17 December 2026
 \end{center}
-
-\section*{Abstract}
+\noindent\textbf{Abstract.}
 US Treasury liquidity operations bought back \$108.255 billion in face value of nominal bonds in the two longest maturity buckets from 2024Q2 through 2026Q3. What could replace the interest rate exposure removed in each quarter? I allow arbitrary nonnegative amounts at the terms of that quarter's fixed-rate auctions and surviving bills. In all ten quarters, funding the long purchases without reducing dollar duration raises dollar convexity. Preserving weighted average maturity alone also forces an increase whenever feasible. Two supporting lines certify the result under uncertainty about prices and the cost of bridging settlements. After subtracting the linear price change, the funding portfolio has a larger repricing residual for every nonzero parallel shift up to 300 basis points in either direction. The restriction matters at a much finer scale than a day of average maturity. In a benchmark calculation, the smallest shortening that allows unchanged or lower convexity ranges from 1.28 to 9.60 hours. Pooling the shorter purchases with the long ones overturns the duration result in every quarter.
 
 \section{What can replace a discounted bond?}
