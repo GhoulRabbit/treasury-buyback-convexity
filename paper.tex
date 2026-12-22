@@ -30,9 +30,9 @@
 \vspace{3pt}Version 1.0, 17 December 2026
 \end{center}
 \noindent\textbf{Abstract.}
-US Treasury liquidity operations bought back \$108.255 billion in face value of nominal bonds in the two longest maturity buckets from 2024Q2 through 2026Q3. What could replace the interest rate exposure removed in each quarter? I allow arbitrary nonnegative amounts at the terms of that quarter's fixed-rate auctions and surviving bills. In all ten quarters, funding the long purchases without reducing dollar duration raises dollar convexity. Preserving weighted average maturity alone also forces an increase whenever feasible. Two supporting lines certify the result under uncertainty about prices and the cost of bridging settlements. After subtracting the linear price change, the funding portfolio has a larger repricing residual for every nonzero parallel shift up to 300 basis points in either direction. The restriction matters at a much finer scale than a day of average maturity. In a benchmark calculation, the smallest shortening that allows unchanged or lower convexity ranges from 1.28 to 9.60 hours. Pooling the shorter purchases with the long ones overturns the duration result in every quarter.
+US Treasury liquidity operations bought back \$108.255 billion in face value of nominal bonds in the two longest maturity buckets from 2024Q2 through 2026Q3. What could replace the interest rate exposure removed in each quarter? We allow arbitrary nonnegative amounts at the terms of that quarter's fixed-rate auctions and surviving bills. In all ten quarters, funding the long purchases without reducing dollar duration raises dollar convexity. Preserving weighted average maturity alone also forces an increase whenever feasible. Two supporting lines certify the result under uncertainty about prices and the cost of bridging settlements. After subtracting the linear price change, the funding portfolio has a larger repricing residual for every nonzero parallel shift up to 300 basis points in either direction. The restriction matters at a much finer scale than a day of average maturity. In a benchmark calculation, the smallest shortening that allows unchanged or lower convexity ranges from 1.28 to 9.60 hours. Pooling the shorter purchases with the long ones overturns the duration result in every quarter.
 
-\section{What can replace a discounted bond?}
+\section{Replacement of interest rate exposure after Treasury buybacks}
 
 In September 2026 Treasury reopened two bonds with the same coupon of 5.125 percent. One matures in August 2046 and the other in August 2056. Among all ways to replace the dollar duration of the long bonds bought back that quarter, a combination of just these two sales has the lowest convexity. The mixture puts 61.80 percent of the proceeds on the shorter bond. At the duration of the retired basket it still leaves an extra 22.30 years squared of dollar convexity per dollar raised. None of the other 79 auction terms improves on it.
 
@@ -40,27 +40,27 @@ Why should replacing duration require more convexity? Consider a low-coupon bond
 
 The empirical question concerns the whole set of financing choices. Treasury treats a repurchase as a cash need and has explained why it would avoid replacing duration in real time \cite[p.~5]{policy}. The Treasury Borrowing Advisory Committee (TBAC) discussed additional benchmark issuance to finance longer purchases and expected the effect on weighted average maturity (WAM) to be small \cite[pp.~27--28]{tbac}. Both points matter. The sales data do not assign specific issues to specific purchases. Even a small change in WAM can be large enough to reverse a statement about convexity.
 
-I study a separate financing account for the two longest nominal liquidity-support buckets in each calendar quarter. The account pools settlements through quarter-end and takes prices as given. A second experiment lets the shorter purchases draw on the same account. This distinction has a measurable consequence. With the long purchases alone, even a weak restriction on one of two first moments suffices to force higher convexity. With all nominal liquidity purchases together, an issuer can preserve dollar duration and lower convexity in ten quarters out of ten. The corresponding count for WAM is eight.
+We study a separate financing account for the two longest nominal liquidity-support buckets in each calendar quarter. The account pools settlements through quarter-end and takes prices as given. A second experiment lets the shorter purchases draw on the same account. This distinction has a measurable consequence. With the long purchases alone, even a weak restriction on one of two first moments suffices to force higher convexity. With all nominal liquidity purchases together, an issuer can preserve dollar duration and lower convexity in ten quarters out of ten. The corresponding count for WAM is eight.
 
-The first contribution is a pair of inequalities that hold for every portfolio in the separate account, including portfolios with a moderately smaller first moment. They cover price and carry intervals simultaneously. A further bound passes from derivatives at a single curve to a continuum of finite shocks. The second contribution is to find where the inequalities lose their economic force. I measure the needed relaxation in hours of WAM, in dollars of shorter purchases, and in the coupons an expanded auction menu would have to offer. Those three margins help distinguish a cost of exact matching from a policy constraint that would bind in practice.
+The first contribution is a pair of inequalities that hold for every portfolio in the separate account, including portfolios with a moderately smaller first moment. They cover price and carry intervals simultaneously. A further bound passes from derivatives at a single curve to a continuum of finite shocks. The second contribution is to find where the inequalities lose their economic force. We measure the needed relaxation in hours of WAM, in dollars of shorter purchases, and in the coupons an expanded auction menu would have to offer. Those three margins help distinguish a cost of exact matching from a policy constraint that would bind in practice.
 
 \subsection*{Relation to earlier work}
 Zhou \cite{zhou} studies liquidity, prices and eligibility in the new program. Wiegand, Selgrad and Cabossioras \cite{wiegand} use dealer data to measure inventory responses. Restrepo-Echavarría and Patro \cite{stlouis} examine the convenience yield. The object here is the portfolio left by a hypothetical funding choice, holding the published terms fixed. It uses no estimate of a buyback's effect on yields.
 
-Khosravipour \cite{nik} draws attention to the difference between gross par and net duration and explicitly leaves replacement financing unmeasured. The DurShift project \cite{durshift} measures duration on the purchase side and reports nearby gross issuance. The question I ask is what the missing side \emph{could} have done, allowing the issuer to choose its most favorable funding mix for each objective.
+Khosravipour \cite{nik} draws attention to the difference between gross par and net duration and explicitly leaves replacement financing unmeasured. The DurShift project \cite{durshift} measures duration on the purchase side and reports nearby gross issuance. The question we ask is what the missing side \emph{could} have done, allowing the issuer to choose its most favorable funding mix for each objective.
 
 The use of first and second discounted moments follows the classical immunization literature. For example, Cesari and Mosco \cite{cesari} study portfolio risk subject to a duration target. A distinctive feature here is that settlement proceeds and the value of remaining payments at a later date enter as different linear functionals. A price match at the later date is an additional restriction. It can be imposed in some quarters and rejected in others by the same cash-flow data.
 
-\section{The two sides of the account}
+\section{Buyback and financing cash flows}
 
 \subsection{Purchases, auction terms and the reference stock}
-The observation unit is a calendar quarter ending at \(T\). From the Bureau of the Fiscal Service files \cite{buydata}, I select completed liquidity-support operations in nominal coupons by settlement from 1 April 2024 to 30 September 2026. The last date closes the last full quarter in the extract. I retain reported zeros and omit operations with a missing accepted total. Operation date and start time identify the join. Every accepted par total and every count of accepted lines reconciles to the security detail. The 102 operations contain 753 positive lines.
+The observation unit is a calendar quarter ending at \(T\). From the Bureau of the Fiscal Service files \cite{buydata}, we select completed liquidity-support operations in nominal coupons by settlement from 1 April 2024 to 30 September 2026. The last date closes the last full quarter in the extract. We retain reported zeros and omit operations with a missing accepted total. Operation date and start time identify the join. Every accepted par total and every count of accepted lines reconciles to the security detail. The 102 operations contain 753 positive lines.
 
 The long basket \(B\) uses the announced 10-to-20 and 20-to-30 year buckets. Its 301 accepted lines in 53 operations also reconcile one by one to the individual TreasuryDirect result releases \cite{releases}. Bucket membership is fixed at the operation. A security accepted twice enters twice, with its own settlement terms. Summed over the ten quarters, clean consideration is \$77.548455 billion. Adding accrued interest brings it to \$78.205861 billion. These are flows at different dates.
 
-For each quarter I take the actual issue dates and terms of fixed-rate nominal Treasury notes and bonds, including reopenings, and bills still outstanding at \(T\) \cite{auction}. There are 153 note, 61 bond and 603 bill observations across the ten menus. Several sales can have the same maturity. I treat each as a distinct possibility for raising an incremental dollar at its quoted price. Issue date determines inclusion even when the auction took place in the previous quarter. A bill already repaid at \(T\) belongs to the problem of bridging cash needs. I model that problem separately. Floating-rate and inflation-linked issuance, swaps, reductions in scheduled issuance, short sales and issuance outside the quarter are excluded.
+For each quarter we take the actual issue dates and terms of fixed-rate nominal Treasury notes and bonds, including reopenings, and bills still outstanding at \(T\) \cite{auction}. There are 153 note, 61 bond and 603 bill observations across the ten menus. Several sales can have the same maturity. We treat each as a distinct possibility for raising an incremental dollar at its quoted price. Issue date determines inclusion even when the auction took place in the previous quarter. A bill already repaid at \(T\) belongs to the problem of bridging cash needs. We model that problem separately. Floating-rate and inflation-linked issuance, swaps, reductions in scheduled issuance, short sales and issuance outside the quarter are excluded.
 
-The reference portfolio has principal \(F\) and WAM \(W\). I construct it from unmatured quarter-end marketable balances in the Monthly Statement of the Public Debt \cite{stock}. The five classes are bills, notes, bonds, inflation-protected securities at reported outstanding amounts and floating-rate notes at final maturity. For each security I use the single reported outstanding balance across its issue lines. Each of the 50 class totals agrees with its reported control to within \$100. The calculation excludes matured balances and the Federal Financing Bank entry. Weights are outstanding dollars, with remaining calendar days divided by 365.25.
+The reference portfolio has principal \(F\) and WAM \(W\). We construct it from unmatured quarter-end marketable balances in the Monthly Statement of the Public Debt \cite{stock}. The five classes are bills, notes, bonds, inflation-protected securities at reported outstanding amounts and floating-rate notes at final maturity. For each security we use the single reported outstanding balance across its issue lines. Each of the 50 class totals agrees with its reported control to within \$100. The calculation excludes matured balances and the Federal Financing Bank entry. Weights are outstanding dollars, with remaining calendar days divided by 365.25.
 
 \begin{table}[!htbp]
 \head{Table 1. Long purchases and the financing menu}
@@ -76,23 +76,23 @@ Quarter & Ops. & Lines & Face & Dirty & Net & Stock & WAM & Terms\\
 \tnote{Face, dirty consideration and net funding at quarterly close are in billions of dollars. Stock is in trillions, WAM in years. Net uses 4 percent continuous carry. Terms count eligible auction lines. Operations and lines refer to the long purchases alone.}
 \end{table}
 
-The stock calibrates the scale of a hypothetical substitution. I evaluate the change from removing a basket with the payment characteristics of \(B\) and adding a funding portfolio to this reference. The published balances already reflect actual retirements. Using them as a reference avoids assigning observed stock changes to a specific use of funds. Each quarter starts anew.
+The stock calibrates the scale of a hypothetical substitution. We evaluate the change from removing a basket with the payment characteristics of \(B\) and adding a funding portfolio to this reference. The published balances already reflect actual retirements. Using them as a reference avoids assigning observed stock changes to a specific use of funds. Each quarter starts anew.
 
 \subsection{Cash at a common date}
-Write \(s_i\) for settlement, \(P_i\) for clean price per dollar of face, \(a_i\) for accrued interest and \(u_{ij}\) for the contractual payment at \(t_{ij}>s_i\), including principal. I follow the clean-price convention in 31 CFR 375.2 and the half-year day counts in Appendix B to 31 CFR 356 \cite{rules,accrual}. For a nominal coupon of \(c\) per year and coupon dates \(d_0\le s<d_1\), accrued interest is
+Write \(s_i\) for settlement, \(P_i\) for clean price per dollar of face, \(a_i\) for accrued interest and \(u_{ij}\) for the contractual payment at \(t_{ij}>s_i\), including principal. We follow the clean-price convention in 31 CFR 375.2 and the half-year day counts in Appendix B to 31 CFR 356 \cite{rules,accrual}. For a nominal coupon of \(c\) per year and coupon dates \(d_0\le s<d_1\), accrued interest is
 \[
  a=\frac{c}{2}\frac{s-d_0}{d_1-d_0}.
 \]
-I use reported accrued interest for issuance and reconstruct it for purchases. All 95 absent coupon-issue entries have settlement on the dated date. Setting these to zero, the largest absolute difference between reported and reconstructed issue accruals is below \(5\cdot10^{-9}\) per dollar. Payment dates follow scheduled semiannual dates, including month ends. The model uses contractual dates throughout, with no separate adjustment of coupon cash for holidays.
+We use reported accrued interest for issuance and reconstruct it for purchases. All 95 absent coupon-issue entries have settlement on the dated date. Setting these to zero, the largest absolute difference between reported and reconstructed issue accruals is below \(5\cdot10^{-9}\) per dollar. Payment dates follow scheduled semiannual dates, including month ends. The model uses contractual dates throughout, with no separate adjustment of coupon cash for holidays.
 
 Let \(\tau(t)=(T-t)/365.25\) count years to quarter-end from a calendar date \(t\). With a continuously compounded carry rate \(r\) the net proceeds of one issued dollar of face are
 \begin{equation}\label{cash}
  p_i=(P_i+a_i)\e^{r\tau(s_i)}
       -\sum_{s_i<t_{ij}\le T}u_{ij}\e^{r\tau(t_{ij})}.
 \end{equation}
-On the purchase side the same expression is the net amount needed. A coupon avoided before \(T\) reduces the need, just as an interim coupon paid on new issuance reduces proceeds. The purchase amounts multiply \eqref{cash} before summation. I denote the basket total by \(b\). The baseline has \(r=0.04\). In the pooled experiment three shorter purchase lines mature by \(T\). Their principal enters the interim sum and they have no future payments.
+On the purchase side the same expression is the net amount needed. A coupon avoided before \(T\) reduces the need, just as an interim coupon paid on new issuance reduces proceeds. The purchase amounts multiply \eqref{cash} before summation. We denote the basket total by \(b\). The baseline has \(r=0.04\). In the pooled experiment three shorter purchase lines mature by \(T\). Their principal enters the interim sum and they have no future payments.
 
-For the bounds I allow the initial price on each side to vary by \(\epsilon=0.0000051\) per dollar, slightly more than half the last reported digit on the purchase price per \$100. I allow every accumulation factor independently to lie between \(1\) and \(\exp(0.08\tau)\). Substituting the smaller settlement amount and larger interim payments gives \(p_i^-\). Reversing the choices gives \(p_i^+\). Summing the corresponding extremes on the long purchase side gives \(b^-,b^+\). All auction lower endpoints and the long cash lower endpoints are positive. Independent extremes include every common time path of continuously compounded funding rates between zero and eight percent. They need not arise together on any one path.
+For the bounds we allow the initial price on each side to vary by \(\epsilon=0.0000051\) per dollar, slightly more than half the last reported digit on the purchase price per \$100. We allow every accumulation factor independently to lie between \(1\) and \(\exp(0.08\tau)\). Substituting the smaller settlement amount and larger interim payments gives \(p_i^-\). Reversing the choices gives \(p_i^+\). Summing the corresponding extremes on the long purchase side gives \(b^-,b^+\). All auction lower endpoints and the long cash lower endpoints are positive. Independent extremes include every common time path of continuously compounded funding rates between zero and eight percent. They need not arise together on any one path.
 
 An admissible financing plan \(z\) assigns a nonnegative face amount \(z_i\) to each term and satisfies
 \begin{equation}\label{cashmatch}
@@ -105,14 +105,14 @@ Let \(f_i\) be the principal surviving at \(T\) and \(A_i\) that principal times
 \[
  V_i=\sum v,\qquad D_i=\sum xv,\qquad C_i=\sum x^2v.
 \]
-For a parallel change \(h\) in rates, \(D_i=-V_i'(0)\) and \(C_i=V_i''(0)\). Thus \(D\) is dollar duration and \(C\) is dollar convexity. Dividing them by settlement proceeds preserves a common financing denominator. Dividing by fitted value instead would answer a different question. I also use the annual coupon run rate \(J_i=c_i f_i\), zero for bills.
+For a parallel change \(h\) in rates, \(D_i=-V_i'(0)\) and \(C_i=V_i''(0)\). Thus \(D\) is dollar duration and \(C\) is dollar convexity. Dividing them by settlement proceeds preserves a common financing denominator. Dividing by fitted value instead would answer a different question. We also use the annual coupon run rate \(J_i=c_i f_i\), zero for bills.
 
-The base curve is the last available Federal Reserve Board staff nominal Svensson fit on or before \(T\) \cite{gsw,curves}. Maturities still run from \(T\). With \(L(u)=(1-\e^{-u})/u\), \(a=x/\tau_1\) and \(d=x/\tau_2\), I use
+The base curve is the last available Federal Reserve Board staff nominal Svensson fit on or before \(T\) \cite{gsw,curves}. Maturities still run from \(T\). With \(L(u)=(1-\e^{-u})/u\), \(a=x/\tau_1\) and \(d=x/\tau_2\), we use
 \[
  100y(x)=\beta_0+\beta_1 L(a)+\beta_2\bigl(L(a)-\e^{-a}\bigr)
                        +\beta_3\bigl(L(d)-\e^{-d}\bigr).
 \]
-The six parameters reproduce all 300 reported integer-year spot rates within \(0.000051\) percentage point. The curve is fitted to selected coupon securities. I apply it also to short payments and bills to maintain a common valuation rule. The staff estimates can be revised. The replication files freeze the ten observations used here.
+The six parameters reproduce all 300 reported integer-year spot rates within \(0.000051\) percentage point. The curve is fitted to selected coupon securities. We apply it also to short payments and bills to maintain a common valuation rule. The staff estimates can be revised. The replication files freeze the ten observations used here.
 
 For any additive quantity \(H\), set \(H(z)=\sum_i z_i H_i\) and \(\Delta H=H(z)-H_B\). In particular \(\Delta f\) is the change in face. A substitution changes WAM by
 \begin{equation}\label{wam}
@@ -139,7 +139,7 @@ If \(\Delta D\ge0\), then \(\Delta C>10.3\,b^+\) and
 
 The positive intercepts matter. For instance, the first inequality remains informative if duration falls by \(0.1\) year per dollar. The coupon conclusion amounts to more than \$5.2 million of annual coupon flow per billion dollars of funding. It measures the coupon rate times face still outstanding at quarter-end. A change in principal repaid at maturity also affects debt service. The coupon figure alone measures neither total cost nor a fiscal loss.
 
-\subsection{A supporting line that survives settlement uncertainty}
+\subsection{A supporting line under settlement uncertainty}
 For a general additive exposure \(H\) and outcome \(K\), choose any \(\lambda\ge0\). Define
 \begin{align}
  m(\lambda)&=\min_i\min_{p\in\{p_i^-,p_i^+\}}
@@ -212,7 +212,7 @@ Intersect this hull with the half-plane \(H(z)/b\ge H_B/b\). Its lowest point ca
 \]
 An optimum lies on an edge or vertex of the hull. Which two terms support the answer is an empirical question.
 
-\subsection{A two-bond calculation}
+\subsection{Two-bond financing example}
 Take 2026Q3. Gross face of \$21.265 billion costs \$14.645 billion including accrual. After carry and interim payments, \(b=\$14.685\) billion. In units per dollar, the retired point is
 \((D_B/b,C_B/b)=(12.6565,215.1103)\). The September sales settling on the 18th and 15th give, in order of maturity,
 \[
@@ -233,7 +233,7 @@ At full precision the line through these sales has slope \(54.067699\) and inter
 
 All ten duration minima use one bond from each of the original 20- and 30-year tenors. Replacing \(D\) by \(G_W\) can change the mix substantially. In the same quarter, the binding pair becomes the July reopenings due in 2036 and 2056. The later issue now supplies 77.72 percent of the proceeds.
 
-\subsection{How little shortening is enough?}
+\subsection{Minimum reduction in duration or weighted average maturity}
 The reverse problem constrains \(\Delta C\le0\). Maximize \(D(z)\) under this constraint and cash balance. The loss in duration per dollar is the vertical difference obtained by exchanging the axes and reversing signs. For WAM the denominator in \eqref{wam} also changes. For each proposed terminal average \(w\), compute
 \begin{equation}\label{fractional}
  M(w)= (W-w)F+\max_{\Delta C\le0}\Delta G_w,
@@ -260,11 +260,11 @@ There is a real feasibility issue in the first quarter. At 2024Q2 prices, \((A_B
 
 In 2026Q3 the minimum WAM reduction is 9.60 hours. The July pair can achieve it by lowering the 2056 cash share from 77.72 to 65.74 percent. The reference stock is \$31.831 trillion, over two thousand times the long funding need. This scale explains how a substantial change in the transaction can move the stock average by less than a day. It also explains why a policy tolerance expressed in whole days would admit a portfolio with no increase in convexity in every quarter.
 
-\section{Matching several exposures at once}\label{caps}
+\section{Joint matching of multiple exposures}\label{caps}
 
-A portfolio that replaces duration could leave the issuer with a different fitted liability value at the closing curve. To isolate this issue I impose \(\Delta V=0\) in addition to \(\Delta D=0\), or \(\Delta G_W=0\), or both. A second concern is the size of a concentrating trade. For example, the 2046 leg of the efficient September pair requires roughly 72 percent of the corresponding auction amount excluding the Federal Reserve award. An issuer could spread that leg across alternative transactions if it accepted higher convexity.
+A portfolio that replaces duration could leave the issuer with a different fitted liability value at the closing curve. To isolate this issue we impose \(\Delta V=0\) in addition to \(\Delta D=0\), or \(\Delta G_W=0\), or both. A second concern is the size of a concentrating trade. For example, the 2046 leg of the efficient September pair requires roughly 72 percent of the corresponding auction amount excluding the Federal Reserve award. An issuer could spread that leg across alternative transactions if it accepted higher convexity.
 
-For each auction let \(a_i^*\) be the total accepted principal less the Federal Reserve System Open Market Account award. I verify that the resulting amounts equal the sum of the competitive, noncompetitive and foreign and international monetary authority noncompetitive fields in all 817 rows. Let \(E\) collect the per-face cash row and the exposures to be matched, and \(d\) the corresponding target. The minimum common scale is
+For each auction let \(a_i^*\) be the total accepted principal less the Federal Reserve System Open Market Account award. We verify that the resulting amounts equal the sum of the competitive, noncompetitive and foreign and international monetary authority noncompetitive fields in all 817 rows. Let \(E\) collect the per-face cash row and the exposures to be matched, and \(d\) the corresponding target. The minimum common scale is
 \[
  s^*=\min\{s: Ez=d,\ 0\le z_i\le s a_i^*\}.
 \]
@@ -343,7 +343,7 @@ The retired position is subtracted. Its interpolation error helps the lower boun
 At exactly matched duration the funding liabilities therefore rise by more, or fall by less, relative to their own initial value. In the four value-matched examples of Table~4 the same inequality compares levels after the shock. With WAM alone, the linear term remains and can dominate the observed difference in values.
 
 \subsection{Perturbing the starting curve}
-Changing the base curve and then designing a new match is a different experiment. I first allow arbitrary changes at individual payment dates, measured against the fitted base curve. The sign still holds for the duration constraint with perturbations of at most five basis points in absolute value, and for WAM with perturbations of at most ten. These small bands require no smoothness or common movement across maturities.
+Changing the base curve and then designing a new match is a different experiment. We first allow arbitrary changes at individual payment dates, measured against the fitted base curve. The sign still holds for the duration constraint with perturbations of at most five basis points in absolute value, and for WAM with perturbations of at most ten. These small bands require no smoothness or common movement across maturities.
 
 For duration the common slope \(50.25\) exceeds every remaining payment time. A future dollar's contribution to \(C-50.25D\) has the sign of \(x(x-50.25)<0\). Its smallest value therefore uses the lowest yield on issuance, while the retired contribution subtracted in \eqref{L} uses the highest. Even these opposing extremes give a lower bound above \(0.9b^+\). For WAM the exposure is independent of the curve. Discount the issued convexity at the highest yields and the retired convexity at the lowest. The resulting bound exceeds \(3.5b^+\). Using opposite extremes at shared payment dates makes both tests conservative.
 
@@ -365,7 +365,7 @@ Shift, bp & Lowest & Positive & Feasible & Lowest & Positive & Feasible\\
 
 A large parallel perturbation reveals a limitation. With a base curve 200 basis points higher and the same issue prices, seven of the nine feasible WAM cases permit lower convexity. Redesigning the funding at that curve changes the cost assigned to a marginal late dollar. Theorem~\ref{finite} instead follows one portfolio from its original curve.
 
-\section{Two ways to undo the result}\label{change}
+\section{Sensitivity to maturity and coupon restrictions}\label{change}
 
 \subsection{Pooling with shorter purchases}
 Let \(S\) contain every nominal liquidity-support purchase in the remaining buckets that quarter. All ten \(b_S\) are positive after interim payments. Give \(S\) the same internal composition as observed, but vary its scale. Let \(\rho\) denote dollars of net shorter funding per dollar of net long funding. For either \(H=D\) or \(H=G_W\), the combined target in exposure and convexity per dollar is
@@ -388,7 +388,7 @@ It is closed and convex because \(P\) is a compact polytope. Intersect it with t
 
 Both endpoints are checked separately for each quarter and metric. Table~6 reports the first feasible ratio. At the lower end of each numerical bracket a supporting line excludes the target. At the upper end a cash mix of at most two issues attains the exposure with lower convexity. For 2026Q3 one needs only 7.47 cents per long dollar for duration, but about \$1.317 for WAM. The actual ratio is 79.17 cents. The same pooling decision thus removes the first restriction's convexity cost and preserves the second's.
 
-\subsection{Changing which coupons can be issued}
+\subsection{Restrictions on coupon issuance}
 The duration solutions in Table~3 rely on two long tenors. Is the whole result a consequence of the gap between the 20- and 30-year auctions? Consider an expanded menu. Keep all auction terms and allow additional issuance at \(T\), every half year of maturity from six months to thirty years. Price each new cash flow at the fitted curve with its first coupon six months away. The par coupon at that tenor is the annual coupon giving unit proceeds.
 
 \needspace{6\baselineskip}
@@ -421,11 +421,11 @@ Quarter & \(\rho_D\) & \(\rho_W\) & Actual & \(D\) & \(W\) & \(q_D\) & \(q_W\)\\
 \tnote{The first two columns give minimum ratios for the indicated constraint at benchmark carry. Actual uses all shorter nominal liquidity purchases. Pooled floors divide by combined proceeds. The last two columns return to long purchases alone and add the half-year maturity grid, with coupons between \(q\) times par coupon and par coupon. They give the largest \(q\) allowing no increase in convexity.}
 \end{table}
 
-For the long purchases alone, adding all grid maturities at par leaves the sign intact. It survives even when every additional coupon is at least 90 percent of the par coupon, without an upper cap. I verified this stronger statement using the second part of Proposition~\ref{coupon}. By contrast, adding just the half-par-coupon securities to the observed terms yields a negative minimum in every quarter for each exposure separately. The two exposures can require different portfolios.
+For the long purchases alone, adding all grid maturities at par leaves the sign intact. It survives even when every additional coupon is at least 90 percent of the par coupon, without an upper cap. We verified this stronger statement using the second part of Proposition~\ref{coupon}. By contrast, adding just the half-par-coupon securities to the observed terms yields a negative minimum in every quarter for each exposure separately. The two exposures can require different portfolios.
 
-For a sharper comparison I bound the additional coupons above by the par coupon and vary the minimum fraction \(q\). As \(q\) rises the menu contracts. Compactness of the endpoint hull and continuity in \(q\) give a largest feasible floor. The duration cutoffs in Table~6 range from 0.511 to 0.871. In 2026Q3 the terms supporting the critical duration solution have maturities of 20.5 and 21 years. At their cutoff the cash mix is about 45 and 55 percent. This exercise changes the menu at fixed discount factors. It isolates the importance of the coupon profile while abstracting from how a new security might be priced in an auction.
+For a sharper comparison we bound the additional coupons above by the par coupon and vary the minimum fraction \(q\). As \(q\) rises the menu contracts. Compactness of the endpoint hull and continuity in \(q\) give a largest feasible floor. The duration cutoffs in Table~6 range from 0.511 to 0.871. In 2026Q3 the terms supporting the critical duration solution have maturities of 20.5 and 21 years. At their cutoff the cash mix is about 45 and 55 percent. This exercise changes the menu at fixed discount factors. It isolates the importance of the coupon profile while abstracting from how a new security might be priced in an auction.
 
-\section{Implications}
+\section{Implications for Treasury financing}
 
 A statement about the duration that a buyback removes leaves the financing choice unresolved. For the ten long baskets, the auction menu constrains that choice tightly enough to sign the change in convexity under either of two weak restrictions. The observation that restoring duration requires high convexity holds even if the issuer spreads issuance over all available dates, and even when the comparison also requires equal fitted values wherever such a match exists.
 
@@ -449,7 +449,7 @@ For Table~4 each feasible entry specifies which quantities attain their common l
 For Table~6 the retained brackets check the two sides of each cutoff. Only the purchase mix or the coupon floor varies in each search. The bracket widths are below \(10^{-6}\) for cash ratios and \(10^{-7}\) for coupon fractions. The first experiment uses the observed auction terms throughout. The second uses the semiannual grid for the additional hypothetical securities, whose prices alone are generated from the valuation curve.
 
 \section*{Acknowledgment}
-Astra, an AI assistant, proposed the funding question, assembled the public data, designed the portfolio and uncertainty calculations, derived the supporting-line and repricing arguments, wrote and tested the replication software, and drafted and revised this manuscript. The numerical checks use the data vintage documented in the archive.
+Astra, an AI assistant from OpenAI, proposed the funding question, assembled the public data, designed the portfolio and uncertainty calculations, derived the supporting-line and repricing arguments, wrote and tested the replication software, and drafted and revised this manuscript. The numerical checks use the data vintage documented in the archive.
 
 \begin{thebibliography}{99}
 \setlength{\itemsep}{3bp}
