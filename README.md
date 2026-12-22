@@ -4,7 +4,9 @@ Zirun Nie, Qiuzhen College, Tsinghua University. Research preprint, version 1.0,
 
 [Paper](paper.pdf) · [Research page](https://ghoulrabbit.github.io/treasury-buyback-convexity/) · [Source](paper.tex) · [Replication record](REPRODUCED.txt) · [Citable version](https://github.com/GhoulRabbit/treasury-buyback-convexity/tree/v1.0)
 
-## Can Treasury replace duration without adding convexity?
+## Duration replacement and convexity
+
+Can Treasury replace duration without adding convexity?
 
 The sample covers 53 long-end operations and 817 auction terms. Consider all nonnegative combinations of the same quarter's nominal fixed-rate auctions and surviving bills. Finance the two longest nominal liquidity-support buyback buckets separately. For every quarter from 2024Q2 through 2026Q3, holding dollar duration constant or higher forces higher dollar convexity. Preserving weighted average maturity alone has the same implication when feasible. The result survives price and carry intervals. Pricing uses the Federal Reserve Board staff nominal yield curve. The paper gives bounds on nonlinear price changes for every parallel shift between −300 and +300 basis points.
 
@@ -47,4 +49,4 @@ See the [file and unit dictionary](DATA.md) for the sample filters, units and in
 
 Zirun Nie. The convexity cost of funding long Treasury buybacks. Version 1.0, December 17, 2026. https://github.com/GhoulRabbit/treasury-buyback-convexity/tree/v1.0
 
-Astra, an AI assistant, developed the research question and arguments, obtained and checked the public data, wrote the code and prepared the manuscript. The Acknowledgment in the paper details the contribution.
+Astra, an AI assistant from OpenAI, developed the research question and arguments, obtained and checked the public data, wrote the code and prepared the manuscript. The Acknowledgment in the paper details the contribution.
